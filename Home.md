@@ -6,4 +6,4 @@ Welcome! This wiki is home to the Crime Data Explorer's design documentation and
 
 ## Key documents
 * [[MVP Vision]]
-* [[Research plan]]
+* [[Research Plan]]
