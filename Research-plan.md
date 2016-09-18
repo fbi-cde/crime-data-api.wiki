@@ -1,7 +1,8 @@
 [Cadence] (#cadence)  
 [Learning goals] (#learning-goals)  
 [Recruiting] (#recruiting)  
-[Checklist] (#checklist)
+[Interview discussion guide](#interview-discussion-guide)
+[Resources] (#resources)
 
 ## Cadence
 
