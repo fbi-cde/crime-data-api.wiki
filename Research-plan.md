@@ -18,7 +18,7 @@
 
 ## Recruiting
 
-* [Interview recruitment templates](https://docs.google.com/document/d/1aoAd9SBC3Jl_846N_pfSt3v5kdJj5Avb3B6ijNq40HY/edit)
+* [Interview recruitment templates](https://docs.google.com/document/d/1aoAd9SBC3Jl_846N_pfSt3v5kdJj5Avb3B6ijNq40HY/edit)🔒
 
 ### Potential profiles
 
@@ -29,7 +29,7 @@
 ## Interview discussion guide
 
 ### Checklist
-* Consent form
+* [Consent form](https://drive.google.com/open?id=0Bzge-BBX8U09TWhFbDF5TW9pa28)🔒 
 * Stickies/notepad/laptop
 
 ### Opening
