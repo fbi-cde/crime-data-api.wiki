@@ -17,18 +17,25 @@
 
 ## Recruiting
 
-### Communication tips
-* Be concise, clear, and friendly
-* Set expectations and follow-up
-* Be respectful of participants time
+* [Email and Slack templates]()
 
-### Email template
+## Interview discussion guide
 
+### Checklist
+* Consent form
+* Stickies/notepad/laptop
 
-## Checklists
+### Opening
 
+### Sample questions
 
-### Resources
+### Closing
+
+Thanks for taking the time to talk with us. We really appreciate it. Do you have any questions? Or are there any topics we covered that you’d like to discuss in more detail?
+
+Excellent! Have a great day.
+
+## Resources
 
 * [18F Method Cards: Recruiting Fundamentals](https://methods.18f.gov/fundamentals/recruiting/)
 * [Doing Research at 18F](https://handbook.18f.gov/research-guidelines/)
