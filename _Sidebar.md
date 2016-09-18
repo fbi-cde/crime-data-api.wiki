@@ -1,5 +1,6 @@
 ### Key documents
 * [[MVP Vision]]
+* [[Research Plan]]
 
 ### Research sprints
 * [[Sprint 1: Recruiting: Sept 19]]
