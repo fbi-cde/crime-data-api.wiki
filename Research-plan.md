@@ -1,13 +1,18 @@
-[Cadence] (#cadence)  
+[Process] (#process)  
 [Learning goals] (#learning-goals)  
 [Recruiting] (#recruiting)  
 [Interview discussion guide](#interview-discussion-guide)  
 [Resources] (#resources)
 
-## Cadence
+## Process
+
+### Primary research
+
+### Secondary research
+
+* [Related reading](https://docs.google.com/spreadsheets/d/1xNipE7QQfZA7tlJB9kBlrBcLLMsyZOKeS94GTY533oc/edit)🔒
 
 ## Learning goals
-
 
 ### Key questions
 * Who are we going to talk to?
@@ -17,11 +22,9 @@
 * How do we measure success?
 
 ## Recruiting
-
 * [Interview recruitment templates](https://docs.google.com/document/d/1aoAd9SBC3Jl_846N_pfSt3v5kdJj5Avb3B6ijNq40HY/edit)🔒
 
 ### Potential profiles
-
 * People who currently use the UCR website
 * SAs who respond to the requests of users
 * Media who reference the UCR for complex queries
