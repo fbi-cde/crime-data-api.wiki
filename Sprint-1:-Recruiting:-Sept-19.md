@@ -4,6 +4,7 @@
 [Takeaways](#takeaways)
 
 ## Research plan
+* [Sprint 1 draft plan](https://docs.google.com/document/d/1fNYSv3YpccG7-VKZ7nBpn40PJoaM3oTA2Znn0kA3kgM/edit#)
 
 ### Open questions
 
