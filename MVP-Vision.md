@@ -14,3 +14,6 @@ The Crime Data Explorer is a digital experience that enables law enforcement and
 * Presents information in plain language
 * Makes use of data visualizations
 * Architected in a way that promotes scalability, performance, and reliability
+
+## Key documents
+* [Discovery workshop recap](https://docs.google.com/presentation/d/1nU1gSb9VBxaEjK4dF5vw88PF5AmF9Iu_QSlAf8jCzP0/edit#slide=id.g16820157a5_0_332)
