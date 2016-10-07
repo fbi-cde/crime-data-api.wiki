@@ -2,6 +2,7 @@
 * [[MVP Vision]]
 * [[Research Plan]]
 * [[Open Data Practices]]
+* [[Further Reading]]
 
 ### Research sprints
 * [[Sprint 1: Recruiting: Sept 19]]
