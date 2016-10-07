@@ -1,5 +1,11 @@
 _Working draft of assumptions and insights about this project from an open data perspective._
 
+## Key quotes
+
+> "No one is getting full data sets into the public in a good way."
+
+> "Data sets don't have value in themselves. They are problematic. The value is to start a conversation."
+
 ## Needs
 
 * Allow people to export the data
