@@ -6,7 +6,7 @@
 * [Justice Research and Statistics Association](http://jrsa.org/)
 
 ## Open Data
-* [Project Open Data](https://project-open-data.cio.gov/)
+* [Project Open Data](https://project-open-data.cio.gov/), Federal Open Data Policy
 * [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/), Center for Government Excellence
 * [Open Data Getting Started Guide](https://www.gitbook.com/book/centerforgov/open-data-getting-started/details), Center for Government Excellence
 * [Open by Default](http://archive.codeforamerica.org/practices/open/open-data/), Code for America
