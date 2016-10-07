@@ -1,8 +1,11 @@
 ## Uniform Crime Reporting (UCR) Program
+* [FBI Uniform Crime Reporting Program](https://ucr.fbi.gov/)
+* [2015 Crime in the U.S. Report](https://ucr.fbi.gov/crime-in-the-u.s/2015/crime-in-the-u.s.-2015)
 
+## Crime Statistics
 * [Justice Research and Statistics Association](http://jrsa.org/)
 
 ## Open Data
-
-* [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/)
+* [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/), GovEx
+* [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
 
