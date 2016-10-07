@@ -1,6 +1,6 @@
 ## Vision statement
 
-The Crime Data Explorer is a digital experience that enables law enforcement and the U.S. public to view, access, and understand local, state, national crime and arrest data.
+The Crime Data Explorer (CDE) is a digital experience that enables law enforcement and the U.S. public to view, access, and understand local, state, national crime and arrest data.
 
 ## Capabilities
 * Increase the public’s understanding and access to crime data
