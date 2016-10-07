@@ -10,5 +10,7 @@
 * [Open Data Getting Started Guide](https://www.gitbook.com/book/centerforgov/open-data-getting-started/details), Center for Government Excellence
 * [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
 * [OpenJustice](https://openjustice.doj.ca.gov/about), California Department of Justice
-* [Publishing Open Government Data](https://www.w3.org/TR/gov-data/), W3C Working Draft
 * [Open Government Data: The Book](https://opengovdata.io/), Joshua Tauberer
+* [Simple Open Data](http://simpleopendata.com/), Tom MacWright
+* [How to Open Data](http://how-to.usopendata.org/), U.S. Open Data
+* [Publishing Open Government Data](https://www.w3.org/TR/gov-data/), W3C Working Draft
