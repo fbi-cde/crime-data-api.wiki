@@ -2,9 +2,14 @@ _Working draft of assumptions and insights about this project from an open data 
 
 ## Needs
 
+* Allow people to export the data
+* Don’t bury the data behind several clicks
+* Include download links for the data behind any chart, graph, or visualization
+* Include caveats in a separate downloadable file
+
 ## Expectations
 
-### Open data standards
+Follow open data standards:
 
 * Make the data available for bulk download
 * Provide raw data
@@ -15,14 +20,7 @@ _Working draft of assumptions and insights about this project from an open data 
 * Explain issues with the data
 * Tell users how current data is
 * Tell users how big the files are
-
-### Additional guidance for the CDE
-
-* Make it easy to export the data
-* Don’t bury the data behind several clicks
-* Include data download links for visualizations
-* Include caveats in a separate file from the machine-readable data file
-* Don't remove features after launch
+* Don’t remove features after launch
 
 ## Potential outcomes
 
