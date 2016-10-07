@@ -6,6 +6,7 @@
 * [Justice Research and Statistics Association](http://jrsa.org/)
 
 ## Open Data
-* [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/), GovEx
+* [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/), Center for Government Excellence
+* [Open Data Getting Started Guide](https://www.gitbook.com/book/centerforgov/open-data-getting-started/details), Center for Government Excellence
 * [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
 
