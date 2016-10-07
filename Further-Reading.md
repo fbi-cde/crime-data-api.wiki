@@ -11,3 +11,4 @@
 * [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
 * [OpenJustice](https://openjustice.doj.ca.gov/about), California Department of Justice
 * [Publishing Open Government Data](https://www.w3.org/TR/gov-data/), W3C Working Draft
+* [Open Government Data: The Book](https://opengovdata.io/), Joshua Tauberer
