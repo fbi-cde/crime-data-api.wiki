@@ -1,6 +1,7 @@
 ### Key documents
 * [[MVP Vision]]
 * [[Research Plan]]
+* [[Open Data Practices]]
 
 ### Research sprints
 * [[Sprint 1: Recruiting: Sept 19]]
