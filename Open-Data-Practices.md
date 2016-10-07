@@ -1,11 +1,6 @@
 _Working draft of assumptions and insights about this project from an open data perspective._
 
-## Potential outcomes
-
-* Engage members of the public in issues that affect their lives
-* Create awareness
-* Show people how government works
-* Make it easy for people to build things with UCR data
+## Needs
 
 ## Expectations
 
@@ -28,3 +23,10 @@ _Working draft of assumptions and insights about this project from an open data 
 * Include data download links for visualizations
 * Include caveats in a separate file from the machine-readable data file
 * Don't remove features after launch
+
+## Potential outcomes
+
+* Engage members of the public in issues that affect their lives
+* Create awareness
+* Show people how government works
+* Make it easy for people to build things with UCR data
