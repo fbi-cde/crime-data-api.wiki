@@ -1,10 +1,8 @@
-Welcome! This wiki is home to the Crime Data Explorer's design documentation and planning.
+Welcome! This wiki is home to the Crime Data Explorer’s design and planning documentation.
 
 ## Background
 
-The Crime Data Explorer (CDE) is a digital experience that enables law enforcement and the U.S. public to view, access, and understand local, state, national crime and arrest data.
-
-## Approach
+18F is partnering with the FBI to develop a tool that allows law enforcement agencies and the general public to explore and access U.S. crime data. As part of this effort, we're talking to people who have experience working with Uniform Crime Reporting data, developing prototypes, and planning to test our assumptions in usability sessions.
 
 ## Key documents
 * [[MVP Vision]]
