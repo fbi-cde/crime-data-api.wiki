@@ -8,10 +8,13 @@
 ## Open Data
 * [What is open data all about?](https://govex.jhu.edu/question/what-is-open-data-all-about-is-it-the-same-as-freedom-of-informationpublic-records-requirements/), Center for Government Excellence
 * [Open Data Getting Started Guide](https://www.gitbook.com/book/centerforgov/open-data-getting-started/details), Center for Government Excellence
-* [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
+* [Open by Default](http://archive.codeforamerica.org/practices/open/open-data/), Code for America
 * [OpenJustice](https://openjustice.doj.ca.gov/about), California Department of Justice
 * [Open Data Guide](http://opendata.guide/), Mike Headd
-* [Open Government Data: The Book](https://opengovdata.io/), Joshua Tauberer
 * [Simple Open Data](http://simpleopendata.com/), Tom MacWright
+* [Open Data Handbook](http://opendatahandbook.org/), Open Knowledge International
+* [Open Data Policy Guidelines](http://sunlightfoundation.com/opendataguidelines/), Sunlight Foundation
+* [Open Government Data: The Book](https://opengovdata.io/), Joshua Tauberer
 * [How to Open Data](http://how-to.usopendata.org/), U.S. Open Data
 * [Publishing Open Government Data](https://www.w3.org/TR/gov-data/), W3C Working Draft
+* [Open Government Data Principles](https://public.resource.org/8_principles.html)
