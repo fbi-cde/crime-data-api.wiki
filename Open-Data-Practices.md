@@ -2,7 +2,7 @@ _Working draft of assumptions and insights about this project from an open data 
 
 ## Key quotes
 
-> "No one is getting full data sets into the public in a good way."
+> "No one is getting full data sets into the public in a good way."  
 
 > "Data sets don't have value in themselves. They are problematic. The value is to start a conversation."
 
