@@ -4,7 +4,7 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “Say: this is the best data we have.”
 
-> “”
+> “Most people want to play through with the filters, not get the CSV from GitHub.”
 
 ## Needs
 
@@ -14,10 +14,11 @@ _Working draft of assumptions and insights about this project from our interview
   * Offer an API
 
 * Make the data approachable and accessible
+  * Balance national trends and local/personal view
+  * Filter by specific attributes in NIBRS (such as race, age, victim age, relationship)
   * Write caveats and context for people new to crime data
   * Make holes and limitations in the data obvious
   * Explain why comparisons can’t be made
-  * Balance national trends and local/personal view
   * Show simple statistics and visualizations to help readers understand what’s being collected
 
 * Help people understand why the data changes
@@ -36,5 +37,6 @@ _Working draft of assumptions and insights about this project from our interview
 
 * Have two core paths to explore and download the data
 * Reduce the time it takes to see trends over time
+* Be sensitive to the trauma in communities from crime, even when it’s a downward trend
 
 ## Potential outcomes
