@@ -25,10 +25,11 @@
 ## Recruiting
 * [Interview recruitment templates](https://docs.google.com/document/d/1aoAd9SBC3Jl_846N_pfSt3v5kdJj5Avb3B6ijNq40HY/edit)🔒
 
-### Potential profiles
+### User profiles
 * People who currently use the UCR website
-* SAs who respond to the requests of users
-* Media who reference the UCR for complex queries
+* Statistical analysts who respond to user requests
+* Reporters, academics, and criminologists who use UCR data for complex queries
+* People inside the government who reference statistics from UCR data
 
 ## Interview discussion guide
 
