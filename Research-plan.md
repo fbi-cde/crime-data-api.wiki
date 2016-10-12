@@ -10,7 +10,8 @@
 
 ### Secondary research
 
-* [Acronyms and jargon](https://docs.google.com/document/d/1_ITXTvmyA7yMhaCBR7JGaO3jZv_AVh_lZ7ipTYg5O6Q/edit)🔒 
+* [Glossary](https://github.com/18F/crime-data-api/blob/master/terms.yml)
+* [FOIA paths](https://drive.google.com/open?id=0Bzge-BBX8U09YWxfWFpOLUlJa2ZfY1pDeW1vZ25qQkhNUFVB)🔒  
 * [Related reading](https://docs.google.com/spreadsheets/d/1xNipE7QQfZA7tlJB9kBlrBcLLMsyZOKeS94GTY533oc/edit)🔒
 
 ## Learning goals
