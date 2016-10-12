@@ -2,8 +2,9 @@
 * [FBI Uniform Crime Reporting Program](https://ucr.fbi.gov/)
 * [2015 Crime in the U.S. Report](https://ucr.fbi.gov/crime-in-the-u.s/2015/crime-in-the-u.s.-2015)
 
-## Crime Statistics
+## Criminal Justice Data
 * [Justice Research and Statistics Association](http://jrsa.org/)
+* [Crime and Transparency](http://sunlightfoundation.com/policy/municipal_crime/), Sunlight Foundation
 
 ## Open Data
 * [Project Open Data](https://project-open-data.cio.gov/), Federal Open Data Policy
