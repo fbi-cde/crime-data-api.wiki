@@ -38,5 +38,8 @@ _Working draft of assumptions and insights about this project from our interview
 * Have two core paths to explore and download the data
 * Reduce the time it takes to see trends over time
 * Be sensitive to the trauma in communities from crime, even when it’s a downward trend
+* Show data in visualizations, not just tables
 
 ## Potential outcomes
+
+* Increase awareness of what the FBI collects (interest in recidivism rates)
