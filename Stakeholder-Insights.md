@@ -8,15 +8,14 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Expectations
 * 
-* 
-* 
+* Allow people to see crime rates and trends on their own
+* Reduce publication and reporting efforts within the FBI (ex: Crime in the U.S. report could have an executive summary with a few featured visuals)
 
 ## Potential outcomes
 
-* Reduce the number of basic UCR inquiries
+* Reduce the number of calls and emails about basic UCR inquiries
 * Increase more nuanced UCR inquiries
 * Free up analysts to do in-depth data analysis and research studies
-* Reduce publication and reporting efforts within the FBI (ex: Crime in the U.S. report)
 * Change the culture around UCR data so people expect it to change with regular updates
-* Make the data owners lives easier
+* Make the data owners’ lives easier
 * Make a system law enforcement agencies want to use
