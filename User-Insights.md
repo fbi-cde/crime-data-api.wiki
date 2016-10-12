@@ -8,7 +8,13 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Needs
 
-* Present caveats clearly for people new to crime data
+* Allow people to download the data
+  * Filter by county, state, agency, and range of time
+  * Export the data in a delimited file format (such as CSV, XLS)
+  * Offer an API
+
+* Make the data approachable and accessible
+  * Write caveats and context for people new to crime data
   * Make holes and limitations in the data obvious
   * Explain why comparisons can’t be made
 
