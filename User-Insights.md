@@ -17,6 +17,8 @@ _Working draft of assumptions and insights about this project from our interview
   * Write caveats and context for people new to crime data
   * Make holes and limitations in the data obvious
   * Explain why comparisons can’t be made
+  * Balance national trends and local/personal view
+  * Show simple statistics and visualizations to help readers understand what’s being collected
 
 * Help people understand why the data changes
   * Show changes
