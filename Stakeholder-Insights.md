@@ -18,7 +18,7 @@ _Working draft of assumptions and insights about this project from our interview
   * Make tables
   * Print visualizations
 
-* Make the data approachable
+* Make the data approachable and accessible
   * Write for people that are not familiar with the data
   * Allow people to explore data in maps and visualizations
   * Present both national trends and local or county-level data 
