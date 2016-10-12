@@ -1,12 +1,15 @@
 _Working draft of assumptions and insights about this project from our interviews with users._
 
+## Key quotes
+
+> “Say: this is the best data we have.”
+
+> “”
+
 ## Needs
 
 * Present caveats clearly for people new to crime data
-
-* Make holes and limitations in the data obvious
-  * Say: this is the best data we have
-  * Be honest
+  * Make holes and limitations in the data obvious
   * Explain why comparisons can’t be made
 
 * Help people understand why the data changes
