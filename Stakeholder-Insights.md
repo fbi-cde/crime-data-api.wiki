@@ -29,7 +29,7 @@ _Working draft of assumptions and insights about this project from our interview
 ## Expectations
 * Don’t bury the data behind several clicks
 * Allow people to answer their own questions
-  * Drill into the data
+  * Drill into incident-level data
   * Make tables
   * See crime and arrest rates, trends, and percentages changes
   * Sort by agency, county, state, or national level
