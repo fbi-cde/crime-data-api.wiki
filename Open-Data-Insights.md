@@ -8,8 +8,6 @@ _Working draft of assumptions and insights about this project from an open data 
 
 > “Explaining what people are looking at is important. You need to provide sufficient context, without telling people how they should interpret the data.”
 
-> “People want easy mapping, but more experienced users are capable of extracting what they want and can build visualizations on top of that; on the other hand, less sophisticated users tend to prefer simple charts and visualizations as part of the core experience to help them interpret the data.”
-
 ## Needs
 
 * Allow people to export the data
