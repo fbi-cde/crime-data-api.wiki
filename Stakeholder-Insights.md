@@ -1,10 +1,13 @@
 _Working draft of assumptions and insights about this project from our interviews with FBI stakeholders._
 
 ## Key quotes
+> "We have a gold mine."
 
-> "We are good at collecting data, keeping it in a box, and hiding it."
 > "We will show you the data, but we will not draw conclusions."
+
 > "Just because the press says it’s a hate crime, doesn’t mean the investigation says that."
+
+> [People should say:] “I got what I wanted, and got it right away.”
 
 ## Needs
 * Answer typical UCR inquiries
