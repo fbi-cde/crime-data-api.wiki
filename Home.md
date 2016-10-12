@@ -7,5 +7,4 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 ## Key documents
 * [[MVP Vision]]
 * [[Research Plan]]
-* [[Open Data Practices]]
 * [[Further Reading]]
