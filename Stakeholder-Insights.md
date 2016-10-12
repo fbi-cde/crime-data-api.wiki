@@ -16,7 +16,7 @@ _Working draft of assumptions and insights about this project from our interview
   * Allow people to explore data in maps and visualizations
   * Present both national trends and local or county-level data 
   * Include key caveats, a glossary, and methodology information
-  * Help people understand the gaps in data (zero reports v no reports)
+  * Help people understand the gaps in data (zero reports v no reports, jurisdictional, investigation findings)
 * Explain the UCR program in plain language
   * Help people understand the FBI’s role in data collection (reporting is voluntary; FBI doesn’t own the data; FBI can ask about incidents, but doesn’t intervene)
   * Explain why comparisons don’t work
