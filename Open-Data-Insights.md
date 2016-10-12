@@ -6,6 +6,8 @@ _Working draft of assumptions and insights about this project from an open data 
 
 > “Data sets don’t have value in themselves. They are problematic. The value is to start a conversation.”
 
+> “Explaining what people are looking at is important. You need to provide sufficient context, without telling people how they should interpret the data.”
+
 ## Needs
 
 * Allow people to export the data
