@@ -1,10 +1,17 @@
 _Working draft of assumptions and insights about this project from our interviews with FBI stakeholders._
 
+## Key quotes
+
+> "We are good at collecting data, keeping it in a box, and hiding it."
+> "We will show you the data, but we will not draw conclusions."
+> "Just because the press says it’s a hate crime, doesn’t mean the investigation says that."
+
 ## Needs
 * Answer typical UCR inquiries
-* Make the data approachable. Present it in a useful way for everyone.
-* 
-* 
+* Make the data approachable
+* Explain the UCR program in plain language
+* Provide a summary of data changes when they’re made
+* Publicize the CDE so the public knows it’s available
 
 ## Expectations
 * 
