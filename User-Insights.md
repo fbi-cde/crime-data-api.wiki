@@ -29,7 +29,7 @@ _Working draft of assumptions and insights about this project from our interview
 * Help people understand the FBI’s role in data collection
   * Mandated by law to collect
   * Voluntary for agencies to report
-  * FBI depends on 18000 agencies to report
+  * FBI depends on 18,000 agencies to report
   * Inconsistencies in process and systems
   * FBI does not draw instances, depends on other people to tell stories
 
