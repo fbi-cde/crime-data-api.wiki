@@ -1,6 +1,7 @@
 ## Key documents
 * [[MVP Vision]]
 * [[Research Plan]]
+* [[Data Attributes]]
 * [[Further Reading]]
 
 ## Research sprints
