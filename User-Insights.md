@@ -2,6 +2,27 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Needs
 
+* Present caveats clearly for people new to crime data
+
+* Make holes and limitations in the data obvious
+  * Say: this is the best data we have
+  * Be honest
+  * Explain why comparisons can’t be made
+
+* Help people understand why the data changes
+  * Show changes
+  * Explain how often it changes
+  * Explain changes in methodology
+
+* Help people understand the FBI’s role in data collection
+  * Mandated by law to collect
+  * Voluntary for agencies to report
+  * FBI depends on 18000 agencies to report
+  * Inconsistencies in process and systems
+  * FBI does not draw instances, depends on other people to tell stories
+
 ## Expectations
+
+
 
 ## Potential outcomes
