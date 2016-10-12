@@ -26,6 +26,7 @@ _Working draft of assumptions and insights about this project from our interview
 
 ## Expectations
 
-
+* Have two core paths to explore and download the data
+* Reduce the time it takes to see trends over time
 
 ## Potential outcomes
