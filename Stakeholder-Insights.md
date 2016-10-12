@@ -10,7 +10,13 @@ _Working draft of assumptions and insights about this project from our interview
 > [People should say:] “I got what I wanted, and got it right away.”
 
 ## Needs
-* Answer typical UCR inquiries
+
+* Present typical UCR inquiries so people can answer their own questions
+  * See crime and arrest rates, trends, and percentages changes
+  * Sort by agency, county, state, or national level
+  * Drill into incident-level data
+  * Make tables
+  * Print visualizations
 * Make the data approachable
   * Write for people that are not familiar with the data
   * Allow people to explore data in maps and visualizations
@@ -23,19 +29,14 @@ _Working draft of assumptions and insights about this project from our interview
   * Explain the crime hierarchy in summary data
   * Outline the difference between incidents and offenses in NIBRS
   * Include important context, such as related policies, links, or reports from the FBI
-* Provide a summary of data changes when they’re made
-* Publicize the CDE so the public knows it’s available
+* Allow people to download data in a useable format
 
 ## Expectations
+
 * Don’t bury the data behind several clicks
-* Allow people to answer their own questions
-  * Drill into incident-level data
-  * Make tables
-  * See crime and arrest rates, trends, and percentages changes
-  * Sort by agency, county, state, or national level
-* Allow people to print any page
-* Allow people to download data in a useable format
 * Reduce publication and reporting efforts within the FBI (ex: Crime in the U.S. report could have an executive summary with a few featured visuals)
+* Publicize the CDE so the public knows it’s available
+* Provide a summary of data changes when they’re made
 
 ## Potential outcomes
 
