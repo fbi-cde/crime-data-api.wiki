@@ -10,7 +10,7 @@
 * [[Sprint 4: Discovery: Oct 10]]
 * [[Sprint 5: Synthesize and Report: Oct 17]]
 
-### What we heard
+### Research insights
 * [[Stakeholder Insights]]
 * [[User Insights]]
 * [[Open Data Insights]]
