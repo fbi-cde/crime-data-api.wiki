@@ -24,7 +24,7 @@ _Working draft of assumptions and insights about this project from our interview
   * Include key caveats, a glossary, and methodology information
   * Help people understand the gaps in data (zero reports v no reports, jurisdictional, investigation findings)
 * Explain the UCR program in plain language
-  * Help people understand the FBI’s role in data collection (reporting is voluntary; FBI doesn’t own the data; FBI can ask about incidents, but doesn’t intervene)
+  * Help people understand the FBI’s role in data collection (reporting is voluntary; FBI doesn’t own the data; FBI can ask about incidents, but doesn’t intervene; errors in data due to disparate systems)
   * Explain why comparisons don’t work
   * Explain the crime hierarchy in summary data
   * Outline the difference between incidents and offenses in NIBRS
