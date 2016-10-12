@@ -3,7 +3,7 @@
 * [[Research Plan]]
 * [[Further Reading]]
 
-## Research
+## Research sprints
 * [[Sprint 1: Recruiting: Sept 19]]
 * [[Sprint 2: Discovery: Sept 26]]
 * [[Sprint 3: Discovery: Oct 3]]
