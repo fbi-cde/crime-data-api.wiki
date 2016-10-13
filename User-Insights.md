@@ -18,8 +18,9 @@ _Working draft of assumptions and insights about this project from our interview
 * Make the data approachable and accessible
   * Balance national trends and local/personal view
   * Filter by specific attributes in NIBRS (such as race, age, victim age, relationship)
-  * Write caveats and context for people new to crime data (such as crime definitions, no reports v zero reports, setting changes in rates in larger historical context)
-  * Make holes and limitations in the data obvious
+  * Write caveats and context for people new to crime data (such as crime definitions, setting changes in rates in larger historical context)
+  * Make holes and limitations in the data obvious (methodology, data quality information)
+  * Expose areas of misinterpretation (such as race classifications, places v jurisdictions, reported v committed crimes, no reports v zero reports)
   * Explain why comparisons can’t be made
   * Show simple statistics and visualizations to help readers understand what’s being collected
   * Explain table attributes inline
