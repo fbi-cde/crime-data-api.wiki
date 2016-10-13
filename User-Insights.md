@@ -36,9 +36,12 @@ _Working draft of assumptions and insights about this project from our interview
 ## Expectations
 
 * Have two core paths to explore and download the data
+* Strong desire to compare places, trends over time, and datasets
+  * Expectation about comparing places is there despite warnings against it
 * Reduce the time it takes to see trends over time
 * Be sensitive to the trauma in communities from crime, even when it’s a downward trend
 * Show data in visualizations, not just tables
+  * Link directly to data from visualizations
 
 ## Potential outcomes
 
