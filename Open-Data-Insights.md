@@ -15,7 +15,7 @@ _Working draft of assumptions and insights about this project from an open data 
 * Allow people to export the data
 * Don’t bury the data behind several clicks
 * Include download links for the data behind any chart, graph, or visualization
-* Include caveats in a separate downloadable file
+* Include caveats from the website in a separate downloadable file
 
 ## Expectations
 
@@ -30,7 +30,7 @@ Follow open data standards:
 * Explain issues with the data
 * Tell users how current data is
 * Tell users how big the files are
-* Don’t remove features after launch
+* Don’t remove data download features after launch
 
 ## Potential outcomes
 
