@@ -8,6 +8,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “What’s missing can be just as interesting as what’s there.”
 
+> “Granularity! When it doubt, offer as much as possible.”
+
 ## Needs
 
 * Allow people to download the data
