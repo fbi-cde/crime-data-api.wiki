@@ -53,3 +53,8 @@ _Working draft of assumptions and insights about this project from our interview
 ## Potential outcomes
 
 * Increase awareness of what the FBI collects (interest in recidivism rates)
+* Allow the FBI to release the data more quickly (improve timeliness and relevance of UCR)
+* Improve communication between the FBI and experts users
+* Improve UCR data quality by exposing its flaws
+  * Increase awareness about which agencies are not reporting
+  * Inspire more law enforcement agencies to report crime with NIBRS
