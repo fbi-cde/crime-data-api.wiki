@@ -6,6 +6,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “Most people want to play through with the filters, not get the CSV from GitHub.”
 
+> “What’s missing can be just as interesting as what’s there.”
+
 ## Needs
 
 * Allow people to download the data
@@ -16,10 +18,11 @@ _Working draft of assumptions and insights about this project from our interview
 * Make the data approachable and accessible
   * Balance national trends and local/personal view
   * Filter by specific attributes in NIBRS (such as race, age, victim age, relationship)
-  * Write caveats and context for people new to crime data
+  * Write caveats and context for people new to crime data (such as crime definitions, no reports v zero reports, setting changes in rates in larger historical context)
   * Make holes and limitations in the data obvious
   * Explain why comparisons can’t be made
   * Show simple statistics and visualizations to help readers understand what’s being collected
+  * Explain table attributes inline
 
 * Help people understand why the data changes
   * Show changes
