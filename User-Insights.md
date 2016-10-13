@@ -10,6 +10,8 @@ _Working draft of assumptions and insights about this project from our interview
 
 > “Granularity! When it doubt, offer as much as possible.”
 
+> “The old journalism motto: sunshine is the best disinfectant.”
+
 ## Needs
 
 * Allow people to download the data
