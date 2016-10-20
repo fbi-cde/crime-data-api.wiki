@@ -1,11 +1,9 @@
-## Background
-* [[Data Attributes]]
-* [[Further Reading]]
-
-## Product experience
+## Key documents
 * [[MVP Vision]]
+* [[Data Attributes]]
 * [[Experience Principles]]
 * [[Content Standards]]
+* [[Further Reading]]
 
 ## Research plan
 * [[Sprint 1: Recruiting: Sept 19]]
