@@ -2,7 +2,7 @@
 * [[Data Attributes]]
 * [[Further Reading]]
 
-## Product Experience
+## Product experience
 * [[Experience Principles]]
 * [[MVP Vision]]
 * [[Content Standards]]
