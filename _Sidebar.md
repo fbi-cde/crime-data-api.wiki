@@ -2,7 +2,7 @@
 * [[MVP Vision]]
 * [[Data Attributes]]
 * [[Experience Principles]]
-* [[Content Standards]]
+* [[Editorial Notes]]
 * [[Further Reading]]
 
 ## Research plan
