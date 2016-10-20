@@ -3,8 +3,8 @@
 * [[Further Reading]]
 
 ## Product experience
-* [[Experience Principles]]
 * [[MVP Vision]]
+* [[Experience Principles]]
 * [[Content Standards]]
 
 ## Research plan
