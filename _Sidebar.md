@@ -2,6 +2,7 @@
 * [[MVP Vision]]
 * [[Research Plan]]
 * [[Data Attributes]]
+* [[Experience Principles]]
 * [[Further Reading]]
 
 ## Research sprints
