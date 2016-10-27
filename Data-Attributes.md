@@ -28,14 +28,16 @@
 - Crime / offense
 - Change (percentage)
 - Community type
-- Offender age
-- Offender sex
-- Offender race
-- Victim age
-- Victim sex
-- Victim race
-- Weapon
+- Offender
+  - Age
+  - Sex
+  - Race
+- Victim
+  - Age
+  - Sex
+  - Race
 - Relationship
+- Weapon
 - Time
   - Year
   - Month
