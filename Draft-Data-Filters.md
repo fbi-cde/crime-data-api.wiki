@@ -1,7 +1,7 @@
 # CRIME TYPE
 ## Violent Crime
 - Murder
-- Manslaughter
+- Non-negligent Manslaughter
 - Rape
 - Robbery
 - Aggravated Assault
