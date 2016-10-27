@@ -10,3 +10,4 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 * [[Research Plan]]
 * [[Experience Principles]]
 * [[Further Reading]]
+* [[Planned Endpoints]]
