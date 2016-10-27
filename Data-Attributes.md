@@ -17,7 +17,7 @@
 - Law enforcement officers killed and assaulted (LEOKA) (summary counts)
 - Use of force (not available in UCR yet)
 - Animal cruelty (not available in UCR yet)
-- Human trafficking
+- Human trafficking (summary counts)
 - Arson (summary counts)
 
 ## Filters
