@@ -8,7 +8,7 @@
 ## Property crime
 - Burglary
 - Larceny-theft
-- Mother vehicle theft
+- Motor vehicle theft
 - Arson
 
 ## Other datasets
