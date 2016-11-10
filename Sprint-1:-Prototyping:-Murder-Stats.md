@@ -1,7 +1,7 @@
 ## Research plan
 * [Sprint 1 scenario]()🔒 
 * [Sprint 1 folder]()🔒 
-* [Script]()🔒 
+* []()🔒 
 
 ## User group
 
