@@ -1,13 +1,7 @@
-Welcome! This wiki is home to the Crime Data Explorer’s design and planning documentation.
+Welcome! This is the wiki for the Crime Data Explorer’s API.
 
-## Background
-
-18F is partnering with the FBI to develop a tool that allows law enforcement agencies and the general public to explore and access U.S. crime data. As part of this effort, we’re interviewing people who have experience working with [Uniform Crime Reporting](https://ucr.fbi.gov/) data, developing prototypes, and planning to test our assumptions in usability sessions.
+For design and planning documentation, see the [Crime Data Explorer wiki](https://github.com/18F/crime-data-explorer/wiki/).
 
 ## Key documents
-* [[MVP Vision]]
-* [[Data Attributes]]
-* [[Research Plan]]
-* [[Experience Principles]]
-* [[Further Reading]]
+
 * [[Planned Endpoints]]
